@@ -26,7 +26,7 @@ export default function Navbar() {
                     <span className="text-black font-extrabold tracking-tighter text-lg uppercase whitespace-nowrap">Muhammad Haroon</span>
                 </div>
                 <div className="hidden md:flex items-center gap-8 text-sm">
-                    <a className="text-gray-600 hover:text-gray-900 transition-colors" href="#about">About</a>
+                    <a className="text-gray-600 hover:text-gray-900 transition-colors" href="#education">Education</a>
                     <a className="text-gray-600 hover:text-gray-900 transition-colors" href="#practice">Practice Areas</a>
                     <a className="text-gray-600 hover:text-gray-900 transition-colors" href="#experience">Experience</a>
                     <a className="text-gray-600 hover:text-gray-900 transition-colors" href="#research">Research</a>
