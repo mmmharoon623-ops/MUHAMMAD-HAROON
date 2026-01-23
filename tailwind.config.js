@@ -7,11 +7,10 @@ export default {
     theme: {
         extend: {
             colors: {
-                "primary": "#4A5568", // Professional Gray
-                "charcoal": "#1A202C", // Dark Charcoal
-                "off-white": "#F7FAFC", // Off-White
-                "light-charcoal": "#2D3748", // Medium Gray
-                "accent": "#718096", // Accent Gray
+                "charcoal": "#2B2B2B",
+                "black": "#000000",
+                "white": "#FFFFFF",
+                "off-white": "#F7FAFC",
             },
             fontFamily: {
                 "display": ["Newsreader", "serif"],

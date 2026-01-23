@@ -35,7 +35,7 @@ export default function Navbar() {
                     {!isContactSection && (
                         <a
                             href="#contact"
-                            className="bg-amber-600 text-white px-5 py-2 rounded font-black hover:bg-amber-700 shadow-md hover:shadow-lg transition-all transform hover:scale-105 active:scale-95 text-xs uppercase tracking-widest"
+                            className="bg-charcoal text-white px-7 py-2.5 rounded-sm font-black hover:bg-black shadow-[0_4px_14px_0_rgba(0,0,0,0.1)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.15)] transition-all transform hover:-translate-y-0.5 active:scale-95 text-[0.65rem] uppercase tracking-[0.2em]"
                         >
                             Contact Now
                         </a>

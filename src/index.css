@@ -8,14 +8,14 @@
     }
 
     body {
-        background-color: #F7FAFC;
-        color: #1A202C;
+        background-color: #FFFFFF;
+        color: #2B2B2B;
         font-family: "Newsreader", serif;
     }
 
     ::selection {
-        background-color: rgba(245, 158, 11, 0.3);
-        color: #1A202C;
+        background-color: rgba(43, 43, 43, 0.1);
+        color: #000000;
     }
 }
 
@@ -23,26 +23,29 @@
 
     /* Glassmorphism Card */
     .glass-card {
-        background: rgba(255, 255, 255, 0.8);
-        backdrop-filter: blur(12px);
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(16px);
+        border: 1px solid rgba(43, 43, 43, 0.05);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
     }
 
-    /* Premium Button */
+    /* Professional Law Button */
     .btn-primary {
-        background: linear-gradient(to right, #f59e0b, #d97706);
-        color: #1A202C;
-        font-weight: 700;
-        padding: 0.75rem 1.5rem;
-        border-radius: 0.75rem;
-        transition: all 0.3s ease;
-        box-shadow: 0 10px 30px rgba(245, 158, 11, 0.25);
+        background: #2B2B2B;
+        color: #FFFFFF;
+        font-weight: 800;
+        padding: 0.85rem 1.75rem;
+        border-radius: 0.5rem;
+        transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        font-size: 0.75rem;
     }
 
     .btn-primary:hover {
-        transform: scale(1.02);
-        box-shadow: 0 15px 40px rgba(245, 158, 11, 0.35);
+        background: #000000;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
     }
 
     /* Subtle Glow */

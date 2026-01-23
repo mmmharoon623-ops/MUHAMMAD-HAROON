@@ -43,28 +43,34 @@ export default function Experience() {
     ];
 
     return (
-        <section className="bg-gray-50 py-20" id="experience">
-            <div className="max-w-6xl mx-auto px-6">
-                <h2 className="text-3xl font-bold text-gray-900 mb-12">Legal Experience</h2>
+        <section className="bg-charcoal py-32 relative overflow-hidden" id="experience">
+            <div className="absolute inset-0 opacity-[0.03] pointer-events-none">
+                <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:60px_60px]"></div>
+            </div>
 
-                <div className="space-y-6">
+            <div className="max-w-6xl mx-auto px-6 relative z-10">
+                <h2 className="text-4xl font-black text-white mb-16 uppercase tracking-tighter">Legal <span className="underline underline-offset-8 decoration-white/20">Experience</span></h2>
+
+                <div className="space-y-10">
                     {experiences.map((exp, i) => (
-                        <div key={i} className="bg-white rounded-xl p-8 border border-gray-100 hover:shadow-2xl transition-all duration-300 hover:border-amber-200 transform hover:-translate-y-1">
-                            <div className="flex justify-between items-start mb-4">
+                        <div key={i} className="bg-white rounded-none p-12 border border-white/10 hover:shadow-[0_40px_100px_-20px_rgba(0,0,0,0.5)] transition-all duration-500 hover:border-white transform hover:-translate-y-2">
+                            <div className="flex justify-between items-start mb-8 gap-6 flex-col md:flex-row">
                                 <div className="flex-1">
-                                    <div className="flex items-center gap-3 mb-2 flex-wrap">
-                                        <h3 className="text-xl font-bold text-gray-900">{exp.title}</h3>
+                                    <div className="flex items-center gap-4 mb-6 flex-wrap">
+                                        <h3 className="text-3xl font-black text-gray-900 uppercase tracking-tight">{exp.title}</h3>
                                         {exp.current && (
-                                            <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold shadow-sm">
+                                            <span className="bg-black text-white px-4 py-1 rounded-none text-[0.65rem] font-black uppercase tracking-widest shadow-xl">
                                                 CURRENT
                                             </span>
                                         )}
                                     </div>
-                                    <p className="text-amber-600 font-semibold mb-3">{exp.company}</p>
-                                    <p className="text-gray-600 leading-relaxed">{exp.desc}</p>
+                                    <p className="text-black font-black uppercase tracking-[0.2em] text-xs mb-6 border-l-4 border-black pl-4">{exp.company}</p>
+                                    <p className="text-gray-600 leading-relaxed font-semibold italic text-base">
+                                        {exp.desc}
+                                    </p>
                                 </div>
-                                <div className="text-right ml-4">
-                                    <div className="text-gray-500 text-sm font-medium bg-gray-50 px-3 py-1 rounded-lg">{exp.period}</div>
+                                <div className="shrink-0">
+                                    <div className="text-black text-[0.7rem] font-black uppercase tracking-[0.25em] bg-gray-50 border border-gray-200 px-6 py-3 rounded-none inline-block">{exp.period}</div>
                                 </div>
                             </div>
                         </div>

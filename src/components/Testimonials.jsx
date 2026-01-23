@@ -65,30 +65,30 @@ export default function Testimonials() {
     ];
 
     const colorMap = {
-        blue: { bg: "bg-blue-50", text: "text-blue-600" },
-        purple: { bg: "bg-purple-50", text: "text-purple-600" },
-        amber: { bg: "bg-amber-50", text: "text-amber-600" },
-        green: { bg: "bg-green-50", text: "text-green-600" }
+        blue: { bg: "bg-gray-50", text: "text-charcoal" },
+        purple: { bg: "bg-gray-50", text: "text-charcoal" },
+        amber: { bg: "bg-gray-50", text: "text-charcoal" },
+        green: { bg: "bg-gray-50", text: "text-charcoal" }
     };
 
     return (
         <>
             {/* Skills */}
-            <section className="bg-white py-20">
+            <section className="bg-white py-24">
                 <div className="max-w-6xl mx-auto px-6">
-                    <h2 className="text-3xl font-bold text-gray-900 mb-12">Skills & Abilities</h2>
+                    <h2 className="text-4xl font-black text-gray-900 mb-16 uppercase tracking-tighter">Skills & <span className="underline underline-offset-8 decoration-gray-200">Abilities</span></h2>
 
-                    <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
                         {skills.map((skill, i) => (
-                            <div key={i} className="bg-gray-50 rounded-xl p-6 border border-gray-100 hover:shadow-xl transition-all duration-300 hover:border-amber-200 transform hover:-translate-y-1">
-                                <div className={`w-14 h-14 ${colorMap[skill.color].bg} rounded-xl flex items-center justify-center mx-auto mb-4 shadow-md`}>
-                                    <span className={`material-symbols-outlined text-2xl ${colorMap[skill.color].text}`}>{skill.icon}</span>
+                            <div key={i} className="bg-white rounded-none p-10 border border-gray-100 hover:shadow-2xl transition-all duration-500 hover:border-black transform hover:-translate-y-2">
+                                <div className={`w-14 h-14 ${colorMap[skill.color].bg} rounded-none border border-gray-100 flex items-center justify-center mx-auto mb-8 shadow-sm group-hover:bg-charcoal transition-colors`}>
+                                    <span className={`material-symbols-outlined text-3xl ${colorMap[skill.color].text}`}>{skill.icon}</span>
                                 </div>
-                                <h3 className="font-bold text-gray-900 mb-4 text-center">{skill.category}</h3>
-                                <ul className="space-y-2">
+                                <h3 className="font-black text-gray-900 mb-6 text-center uppercase text-sm tracking-widest">{skill.category}</h3>
+                                <ul className="space-y-4">
                                     {skill.items.map((item, j) => (
-                                        <li key={j} className="flex items-start gap-2 text-sm text-gray-600">
-                                            <span className="w-1.5 h-1.5 bg-amber-500 rounded-full mt-1.5 shrink-0"></span>
+                                        <li key={j} className="flex items-start gap-3 text-xs text-gray-600 font-bold uppercase tracking-tight">
+                                            <span className="w-1.5 h-1.5 bg-black rounded-none mt-1.5 shrink-0"></span>
                                             {item}
                                         </li>
                                     ))}
@@ -100,30 +100,40 @@ export default function Testimonials() {
             </section>
 
             {/* Memberships */}
-            <section className="bg-gray-50 py-20">
-                <div className="max-w-6xl mx-auto px-6">
-                    <h2 className="text-3xl font-bold text-gray-900 mb-12">Professional Memberships</h2>
+            <section className="bg-charcoal py-32 relative overflow-hidden" id="memberships">
+                <div className="absolute inset-0 opacity-[0.03] pointer-events-none">
+                    <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:60px_60px]"></div>
+                </div>
 
-                    <div className="grid md:grid-cols-2 gap-6">
+                <div className="max-w-6xl mx-auto px-6 relative z-10">
+                    <h2 className="text-4xl font-black text-white mb-16 uppercase tracking-tighter">Professional <span className="underline underline-offset-8 decoration-white/20">Memberships</span></h2>
+
+                    <div className="grid md:grid-cols-2 gap-10">
                         {memberships.map((member, i) => (
-                            <div key={i} className="bg-white rounded-xl p-6 border border-gray-200 hover:shadow-xl transition-all duration-300 hover:border-amber-200">
-                                <div className="flex items-start gap-4">
-                                    <div className="w-14 h-14 bg-amber-50 rounded-xl flex items-center justify-center shrink-0 shadow-md">
-                                        <span className="material-symbols-outlined text-amber-600 text-2xl">workspace_premium</span>
+                            <div key={i} className="bg-white rounded-none p-12 border border-white/10 hover:shadow-[0_40px_100px_-20px_rgba(0,0,0,0.5)] transition-all duration-500 hover:border-white transform hover:-translate-y-2">
+                                <div className="flex items-start gap-8 flex-col sm:flex-row">
+                                    <div className="w-16 h-16 bg-gray-50 border border-gray-100 flex items-center justify-center shrink-0 shadow-sm">
+                                        <span className="material-symbols-outlined text-charcoal text-4xl">workspace_premium</span>
                                     </div>
                                     <div className="flex-1">
-                                        <div className="flex items-center gap-2 mb-2">
-                                            <h3 className="font-bold text-gray-900">{member.title}</h3>
+                                        <div className="flex items-center gap-4 mb-4 flex-wrap">
+                                            <h3 className="font-black text-gray-900 uppercase text-xl tracking-tight">{member.title}</h3>
                                             {member.current && (
-                                                <span className="bg-green-100 text-green-700 px-2 py-0.5 rounded-full text-xs font-semibold">
+                                                <span className="bg-black text-white px-4 py-1 rounded-none text-[0.65rem] font-black uppercase tracking-widest leading-none shadow-xl">
                                                     ACTIVE
                                                 </span>
                                             )}
                                         </div>
-                                        <p className="text-sm text-gray-600 mb-1">{member.org}</p>
-                                        <p className="text-sm text-gray-600 mb-2">{member.council}</p>
-                                        <p className="text-xs text-amber-600 font-medium">{member.date || member.date1}</p>
-                                        {member.date2 && <p className="text-xs text-amber-600 font-medium">{member.date2}</p>}
+                                        <p className="text-sm text-gray-500 font-black uppercase tracking-[0.2em] mb-3">{member.org}</p>
+                                        <p className="text-xs text-gray-400 font-bold italic mb-6 border-l-2 border-gray-100 pl-4">{member.council}</p>
+                                        <div className="space-y-1">
+                                            <p className="text-[0.7rem] text-black font-black uppercase tracking-[0.25em] bg-gray-50 border border-gray-100 px-4 py-2 inline-block">{member.date || member.date1}</p>
+                                            {member.date2 && (
+                                                <div className="block mt-2">
+                                                    <p className="text-[0.7rem] text-black font-black uppercase tracking-[0.25em] bg-gray-50 border border-gray-100 px-4 py-2 inline-block">{member.date2}</p>
+                                                </div>
+                                            )}
+                                        </div>
                                     </div>
                                 </div>
                             </div>
