@@ -60,7 +60,7 @@ export default function About() {
     ];
 
     return (
-        <section className="bg-white py-20" id="education">
+        <section className="bg-white py-20" id="about">
             <div className="max-w-6xl mx-auto px-6">
                 <div className="text-center mb-16">
                     <div className="flex items-center justify-center gap-2 mb-3">

@@ -129,7 +129,7 @@ export default function Research() {
                             <div className="w-12 h-12 bg-gray-900 rounded-2xl flex items-center justify-center shadow-xl">
                                 <span className="material-symbols-outlined text-white text-2xl">groups</span>
                             </div>
-                            <h3 className="text-3xl font-black text-gray-900 italic">Conferences</h3>
+                            <h3 id="conferences" className="text-3xl font-black text-gray-900 italic">Conferences</h3>
                         </div>
                         <div className="space-y-6">
                             {conferences.map((conf, i) => (

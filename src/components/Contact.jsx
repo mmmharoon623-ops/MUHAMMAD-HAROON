@@ -58,7 +58,7 @@ export default function Contact() {
                     <div className="lg:col-span-2">
                         <div className="space-y-10">
                             <div>
-                                <h3 className="text-2xl font-black text-gray-900 mb-6">Contact Details</h3>
+                                <h3 className="text-2xl font-black text-gray-900 mb-6 italic">Professional Channels</h3>
                                 <div className="space-y-6">
                                     <div className="flex items-start gap-5">
                                         <div className="w-14 h-14 bg-gray-900 rounded-2xl flex items-center justify-center shrink-0 shadow-xl">

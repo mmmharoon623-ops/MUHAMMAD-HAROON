@@ -14,11 +14,11 @@ function App() {
         <div className="bg-off-white text-charcoal font-display antialiased overflow-x-hidden min-h-screen pt-16">
             <Navbar />
             <Hero />
+            <PracticeAreas />
             <Stats />
+            <About />
             <Experience />
             <Research />
-            <About />
-            <PracticeAreas />
             <Testimonials />
             <Contact />
             <Footer />
