@@ -56,19 +56,17 @@ export default function Hero() {
                     </div>
 
                     {/* Right Image */}
-                    <div className="relative lg:-mt-12">
-                        <div className="bg-white rounded-3xl p-3 relative border-4 border-gray-50 shadow-2xl overflow-hidden group">
-                            <div className="absolute top-6 right-6 bg-white/95 backdrop-blur-md px-5 py-3 rounded-xl shadow-xl z-20 border border-gray-100 transform group-hover:scale-105 transition-transform">
-                                <div className="text-gray-500 text-xs font-bold uppercase tracking-wider mb-1">Available for</div>
-                                <div className="font-extrabold text-gray-900 text-sm">Legal Consultation</div>
-                            </div>
-                            <div className="w-full relative overflow-hidden rounded-2xl bg-gray-50">
-                                <img
-                                    src={profileImg}
-                                    alt="Muhammad Haroon"
-                                    className="w-full h-auto grayscale contrast-110 brightness-95 group-hover:grayscale-0 transition-all duration-1000 ease-in-out"
-                                />
-                            </div>
+                    <div className="relative lg:-mt-12 group">
+                        <div className="absolute top-10 right-0 lg:-right-4 bg-white/90 backdrop-blur-md px-6 py-4 rounded-[2rem] shadow-[0_20px_50px_-15px_rgba(0,0,0,0.1)] z-20 border border-gray-100 transform group-hover:scale-110 transition-transform duration-700">
+                            <div className="text-amber-600 text-[0.65rem] font-black uppercase tracking-[0.2em] mb-1">Available for</div>
+                            <div className="font-black text-gray-900 text-sm">Legal Consultation</div>
+                        </div>
+                        <div className="w-full relative pointer-events-none">
+                            <img
+                                src={profileImg}
+                                alt="Muhammad Haroon"
+                                className="w-full h-auto grayscale contrast-[1.1] brightness-[1.02] group-hover:grayscale-0 transition-all duration-1000 ease-out mix-blend-multiply"
+                            />
                         </div>
                     </div>
                 </div>

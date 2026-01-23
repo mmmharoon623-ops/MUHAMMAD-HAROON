@@ -16,7 +16,7 @@ export default function Contact() {
 
         // Simulating form submission (using FormSubmit.co approach)
         try {
-            const response = await fetch("https://formsubmit.co/ajax/mmmharoon623@gmail.com", {
+            const response = await fetch("https://formsubmit.co/ajax/985b4ef1da966ee1aba9aeb2a159d0dd", {
                 method: "POST",
                 headers: {
                     'Content-Type': 'application/json',
@@ -139,7 +139,12 @@ export default function Contact() {
                                     <p className="text-gray-600">Thank you for your inquiry. I will get back to you shortly.</p>
                                 </div>
                             ) : (
-                                <form onSubmit={handleSubmit} className="space-y-8">
+                                <form
+                                    action="https://formsubmit.co/985b4ef1da966ee1aba9aeb2a159d0dd"
+                                    method="POST"
+                                    onSubmit={handleSubmit}
+                                    className="space-y-8"
+                                >
                                     <div className="grid md:grid-cols-2 gap-8">
                                         <div className="space-y-2">
                                             <label className="text-xs font-black text-gray-400 uppercase tracking-widest ml-1">Full Name</label>
