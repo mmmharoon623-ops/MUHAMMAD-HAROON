@@ -3,6 +3,7 @@ import Logo from './Logo';
 
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
+    const [isContactSection, setIsContactSection] = useState(false);
 
     // Lock body scroll when menu is open
     useEffect(() => {
@@ -12,6 +13,20 @@ export default function Navbar() {
             document.body.style.overflow = 'unset';
         }
     }, [isOpen]);
+
+    // Track scroll to hide contact button when near contact section
+    useEffect(() => {
+        const handleScroll = () => {
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                const rect = contactSection.getBoundingClientRect();
+                setIsContactSection(rect.top < 100);
+            }
+        };
+
+        window.addEventListener('scroll', handleScroll);
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
 
     return (
         <nav className="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-100 shadow-sm">
